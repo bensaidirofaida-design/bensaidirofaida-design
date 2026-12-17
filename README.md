@@ -1,16 +1,13 @@
-## Hi there 👋
+# Bonjour, je suis Bensaidi rofeida👋
 
-<!--
-**bensaidirofaida-design/bensaidirofaida-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Développeuse web full-stack, je crée des applications e-commerce et de gestion.
 
-Here are some ideas to get you started:
+## Compétences
+Next.js · React · TypeScript · Prisma · Tailwind CSS · PHP · MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets
+- **[AI-Bio-Packaging](https://github.com/bensaidirofaida-design/aibiokraft)** : plateforme e-commerce d'emballages écologiques, [voir le site](https://aibiokraft.vercel.app/ar)
+- **Restaurant-Management-System** : gestion de restaurant (PHP/MySQL)
+
+## Contact
+📧 bensaidirofaida@gmail.com
